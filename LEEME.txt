@@ -1,0 +1,1 @@
+Subir index.html y la carpeta assets completa a la raiz del repositorio. No es necesario ejecutar nuevamente el SQL si ya se aplico.
